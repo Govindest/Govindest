@@ -1,0 +1,54 @@
+# Govind Ramanan
+
+**AI research · Mathematics · Formal verification**
+
+Undergraduate at the University of Pennsylvania (Wharton), exploring how frontier language models can be organized into persistent, reliable systems for mathematical and scientific discovery.
+
+## Research focus
+
+I develop **MathLab**, an experimental research harness for autonomous mathematical reasoning. Its research agenda centers on inference-time orchestration, adaptive proof search, reusable verified lemmas, computational experimentation, and rigorous evaluation of long-horizon reasoning.
+
+The central question: **Can better research architectures unlock mathematical capabilities beyond those of individual models under comparable computational budgets?**
+
+## Selected research
+
+| Project | Contribution | Research artifacts |
+| :--- | :--- | :--- |
+| **Gowers–Long conjecture** | Exact fixed-width formulas and a rectangular bound for 2-increasing sequences; partial width-five bounds. | [Manuscript](https://github.com/Govindest/gowers-long-fixed-width/releases/download/v0.1.0/fixed_width.pdf) · [Lean proofs](https://github.com/Govindest/gowers-long-fixed-width) |
+| **Bala supercongruence** | Full-domain formalization of a generalized binomial supercongruence, including signed upper indices. | [Lean proof](https://github.com/Govindest/bala-supercongruence) · [Palomar registration](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000122&version=1) |
+| **Erdős Problem 340** | Strict improvement to a cubic upper coefficient for the Mian–Chowla sequence. The original exponent conjecture remains open. | [Manuscript and proof](https://github.com/Govindest/erdos-340-cubic-bound) |
+| **Greedy additive sequences** | Improved upper coefficients for greedy \(B_h\)-sets, with formal proof artifacts. | [Manuscript and proof](https://github.com/Govindest/greedy-bh-coefficient) |
+
+These research artifacts are AI-assisted and unrefereed. The repositories document mathematical antecedents, verification scope, reproducibility and provisional novelty assessments.
+
+## MathLab · Experimental AI research
+
+The research infrastructure integrates persistent scheduling, heterogeneous model orchestration, Lean 4 verification, computational search, strategy evolution and controlled inference budgets.
+
+**Preliminary validation** · 30 mathematical problems, Claude Sonnet configurations
+
+| Reasoning strategy | Verified solves |
+| :--- | ---: |
+| One-shot generation | 7 / 30 (23%) |
+| Iterative refinement | 27 / 30 (90%) |
+| Tool-using agent | 29 / 30 (97%) |
+
+These are exploratory results, with unmatched inference budgets and potential benchmark contamination. Ongoing work investigates compute-controlled comparisons, generalization, robustness, and failure modes. The harness is currently a private developer preview; access can be requested for research review.
+
+## Selected accepted contributions
+
+Four merged contributions to the LeftToSolve mathematical proof community:
+
+- [Arithmetic iteration conjecture (A349825)](https://github.com/lefttosolve2/open-math-agents/pull/54602): 1,952-character Lean proof, replacing an 8,249-character accepted proof.
+- [Binomial supercongruence (A357508)](https://github.com/lefttosolve2/open-math-agents/pull/55834): accepted formal proof of the registered specialization.
+- [Mersenne prime congruence (A135659)](https://github.com/lefttosolve2/open-math-agents/pull/48709): historical proof-length optimization, from 757 to 251 characters across [two accepted contributions](https://github.com/lefttosolve2/open-math-agents/pull/12924). Subsequently surpassed.
+
+## Background
+
+Previously conducted computational astrophysics research at Penn, investigating machine learning for galaxy morphology and weak gravitational lensing. Interested in the intersection of mathematical reasoning, artificial intelligence, computational science and entrepreneurship.
+
+**Research interests:** autonomous reasoning · additive and extremal combinatorics · machine-checked mathematics · AI evaluation and reliability
+
+---
+
+Open to research collaboration, independent verification and feedback on the mathematical work.
