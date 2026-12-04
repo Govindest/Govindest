@@ -10,6 +10,16 @@ I develop **MathLab**, an experimental research harness for autonomous mathemati
 
 The central question: **Can better research architectures unlock mathematical capabilities beyond those of individual models under comparable computational budgets?**
 
+## MathLab flagship research
+
+| Project | Current result | Evidence |
+| :--- | :--- | :--- |
+| **One-sided restricted sumsets** | Sharp threshold for sufficiently large primes in Ouyang’s conjecture. The general all-prime case remains open. | [MathLab research note v0.1.0](https://github.com/Govindest/ouyang-restricted-sumsets/releases/tag/v0.1.0) · Written proof with independent AI-assisted audits and partial Lean verification |
+| **Asymmetric rainbow matching** | Sharp thresholds for three families on three equal parts. The general leading-coefficient question remains open. | [Manuscript and Lean](https://github.com/Govindest/sharp-rainbow-matching/releases/tag/v1.0.0) · [Palomar registration](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000021&version=1) |
+| **Binary non-overlapping codes** | Exact maximum sizes and extremizer counts at lengths 30–33. The length-34 upper-bound search is in progress. | [Manuscript, source and independent exact replays](https://github.com/Govindest/nonoverlap-30/releases/tag/v1.2.0) |
+
+The linked packages distinguish written proofs, kernel verification and computational exhaustion. They document substantive AI contributions and the limits of the priority assessments. These are unrefereed research artifacts.
+
 ## Selected research
 
 | Project | Contribution | Research artifacts |
