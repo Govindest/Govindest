@@ -2,13 +2,9 @@
 
 **AI research · Mathematics · Formal verification**
 
-Undergraduate at the University of Pennsylvania (Wharton), exploring how frontier language models can be organized into persistent, reliable systems for mathematical and scientific discovery.
+Undergraduate at the University of Pennsylvania (Wharton). I direct **MathLab**, an AI-assisted research program investigating mathematical and scientific discovery, formal verification and reliable long-horizon reasoning.
 
-## Research focus
-
-I develop **MathLab**, an experimental research harness for autonomous mathematical reasoning. Its research agenda centers on inference-time orchestration, adaptive proof search, reusable verified lemmas, computational experimentation, and rigorous evaluation of long-horizon reasoning.
-
-The central question: **Can better research architectures unlock mathematical capabilities beyond those of individual models under comparable computational budgets?**
+[**MathLab research catalogue**](https://mathlab-research.vercel.app/) · [Scientific discovery index](SCIENTIFIC_DISCOVERY.md)
 
 ## Research highlight: Spending limits under uncertain settlement
 
@@ -27,53 +23,45 @@ The mean initial reserve reduction was **38.65%**. Both policies admitted every 
 
 These are model-level guarantees and synthetic results, not production safety guarantees or realized savings. Priority for the exact combination of techniques remains unestablished. The work is unrefereed.
 
-## MathLab Mathematical Discovery
+## Selected mathematical discoveries
 
-| Project | Current result | Evidence |
-| :--- | :--- | :--- |
-| **One-sided restricted sumsets** | Sharp threshold for sufficiently large primes in Ouyang’s conjecture. The general all-prime case remains open. | [MathLab research note v0.1.0](https://github.com/Govindest/ouyang-restricted-sumsets/releases/tag/v0.1.0) · Written proof with independent AI-assisted audits and partial Lean verification |
-| **Asymmetric rainbow matching** | Sharp thresholds for three families on three equal parts. The sharp leading coefficient is proved for the half range 2 ≤ s ≤ 2k in an independently audited written manuscript; unrestricted parameters remain open. | [(3,3) manuscript and Lean](https://github.com/Govindest/sharp-rainbow-matching/releases/tag/v1.0.0) · [Half-range proof and arithmetic replay](https://github.com/Govindest/rainbow-matching-half-range/releases/tag/v0.1.0) · [Palomar registration](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000021&version=1) |
-| **Erdős Problem 340 (5 ppm coefficient bound)** | For the positive, one-based Mian–Chowla sequence, limsup (6aₙ/n³) < 1 − 1/200000. The original growth exponent remains open. | [Research package](https://github.com/Govindest/erdos-340-cubic-bound) · [Palomar registration](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000072&version=1) |
-| **Gowers–Long (width four)** | For all natural n, F(4,n,n) = 2n − (n mod 2). For all natural m,n, F(4,m,n) ≤ m+n. Here F is the maximum length of a 2-increasing sequence in the indicated box. | [Research package](https://github.com/Govindest/gowers-long-fixed-width) · [Palomar registration](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000075&version=1) |
+| Research | Main result | Evidence |
+| --- | --- | --- |
+| [Sharp rainbow matching](https://github.com/Govindest/sharp-rainbow-matching) | Exact minimum offset for three families in three parts: 6, 8, 12 at n = 3, 4, 5; 3n − 2 for n ≥ 6. | Lean; [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000021&version=1). |
+| [Rainbow matching: half range](https://github.com/Govindest/rainbow-matching-half-range/releases/tag/v0.1.0) | Sharp leading coefficient for fixed 2 ≤ s ≤ 2k; unrestricted range remains open. | Written proof and exact arithmetic checks. |
+| [Ouyang restricted sumsets](https://github.com/Govindest/ouyang-restricted-sumsets/releases/tag/v0.1.0) | Sharp one-sided bound under a + 2b ≤ p + 5 for sufficiently large primes; general all-prime case remains open. | Written proof, partial Lean. |
+| [Gowers–Long](https://github.com/Govindest/gowers-long-fixed-width) | Exact fixed-width formulas F(3,n,n) = ⌊8n/5⌋ and F(4,n,n) = 2n − (n mod 2); F(4,b,c)² ≤ 4bc. | Lean; [width three](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000075&version=1), [width four](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000075&version=1). |
+| [Coclass-two groups](https://github.com/Govindest/coclass-two-counterexample) | Infinite counterexample family for every odd prime to Ruscitti's proposed second-center inclusion. | All-odd-prime Lean development; [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000069&version=1). |
+| [Erdős Problem 340](https://github.com/Govindest/erdos-340-cubic-bound) | limsup 6aₙ/n³ < 1 − 164/10⁶ for the Mian–Chowla sequence; original exponent question remains open. | Lean; [Palomar v2](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000072&version=2). |
+| [Greedy additive sequences](https://github.com/Govindest/greedy-bh-coefficient) | Improved leading coefficient for every fixed h ≥ 3; h = 3 gives 21/512. | Lean; [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000076&version=1). |
+| [Six-pole partial fractions](https://github.com/Govindest/partial-fraction-six-pole) | Nonunique conjugate-paired pole configurations with matching real parts and proportional normalized coefficients. | Lean and exact contraction certificate; [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000101&version=1). |
+| [Bala supercongruence](https://github.com/Govindest/bala-supercongruence) | Full-domain formalization of a generalized binomial supercongruence, including signed upper indices. | Lean; [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000122&version=1). |
 
-The linked packages distinguish written proofs, kernel verification and computational exhaustion. They document substantive AI contributions and the limits of the priority assessments. These are unrefereed research artifacts.
+## Selected scientific discoveries
 
-## MathLab Scientific Discovery
+| Research | Main result | Evidence |
+| --- | --- | --- |
+| [Spectral-gap certification](https://github.com/Govindest/lti-spectral-gap) | For every q ≥ 3, a clock chain has periodic gap 1 and exact local SDP optimum 1/q at every admissible level, refuting unrestricted exact convergence. A complementary written theorem proves finite convergence in the commuting unique-ground-state regime. | Lean checks the diagonal model, Hermitian SDP bridge and limit statement; positive theorem is written. |
+| [Quantum Hamming measurements](https://github.com/Govindest/quantum-hamming-measurements) | Exactly 2r + 1 fixed stabilizer measurement bits are necessary and sufficient for every rank r ≥ 3 in the specified site-support fault model. | Lean all-rank abstract theorem and decoder bridge; physical circuit embedding is written and conditional. |
+| [Asymmetric CSS codes](https://github.com/Govindest/asymmetric-css-dense-optima) | Exact maximum dimension for every binary CSS length n ≥ 16 with logical distances dX ≥ 3, dZ ≥ 4, including degenerate codes. | Written proof and six exact finite certificates; full Lean theorem not asserted. |
+| [Binary non-overlapping codes](https://github.com/Govindest/nonoverlap-30/releases/tag/v1.3.0) | Exact unrestricted maxima at lengths 30–34 and exact counts of attaining codes; length 34 maximum 104,308,960. | Exact exhaustive computation and coverage audits; [archive for 30–33](https://doi.org/10.5281/zenodo.24841553). |
+| [Bell-setting saturation](https://github.com/Govindest/quantum-bob-setting-saturation/releases/tag/v0.1.0) | Quantum behaviors requiring the full finite number of Bob settings, with locality restored after any one deletion. | Written theorem, rational certificates and supporting Lean lemmas. |
+| [Point-scattering invariance](https://github.com/Govindest/point-scattering-invariance) | For every r ≥ 0, 2ʳ noncongruent arrays of 3ʳ⁺¹ identical sites have the same complex transmission and reflection intensities at every positive wavenumber. | Written induction, Lean transfer-matrix algebra and exact search. |
+| [LDOI state discrimination](https://github.com/Govindest/ldoi-local-discrimination/releases/tag/v0.1.0) | Sharp LOCC discrimination bounds for structured quantum ensembles and weighted-filter examples. | Written theorems, exact checks and supporting Lean lemmas. |
+| [Weighted phylogeny](https://github.com/Govindest/weighted-phylogeny-extrema/releases/tag/v0.1.0) | Extremal counts for positively weighted rooted binary trees, including caterpillar maximality. | Written proof, exact checks and supporting Lean lemmas. |
+| [Reduced-shear identifiability](https://github.com/Govindest/reduced-shear-identifiability/releases/tag/v0.1.1) | Many-bin nonidentifiability constructions and sharp inverse stability in a shared efficiency-shift model. | Written proofs and synthetic exact checks. |
+| [Structured sensing](https://github.com/Govindest/structured-sensing-optimality/releases/tag/v0.1.0) | All-period optimality of a repeating schedule in a specified noise regime and exact period-six transition. | Written proofs, exact arithmetic and supporting Lean lemmas. |
+| [Mathematical kinetics](https://github.com/Govindest/formal-kinetics-connectivity/releases/tag/v0.1.1) | Parameter-region connectivity results for signed monomial models and a sharp three-variable two-component example. | Written proofs and supporting Lean replay. |
 
-| Field | Research package |
-| --- | --- |
-| Quantum foundations | [Bell-setting saturation](https://github.com/Govindest/quantum-bob-setting-saturation/releases/tag/v0.1.0) |
-| Quantum information | [LDOI state discrimination](https://github.com/Govindest/ldoi-local-discrimination/releases/tag/v0.1.0) |
-| Computational biology | [Weighted phylogeny extremal theory](https://github.com/Govindest/weighted-phylogeny-extrema/releases/tag/v0.1.0) |
-| Astrophysics | [Reduced-shear identifiability](https://github.com/Govindest/reduced-shear-identifiability/releases/tag/v0.1.0) |
-| Information theory | [Binary non-overlapping codes](https://doi.org/10.5281/zenodo.24841553) |
+## Verification and research integrity
 
-The [Scientific Discovery catalogue](SCIENTIFIC_DISCOVERY.md) gives the original questions, exact contributions, verification scope and open problems.
-
-## Selected research
-
-| Project | Contribution | Research artifacts |
-| :--- | :--- | :--- |
-| **Gowers–Long conjecture** | At first-coordinate width three, the maximum length of a 2-increasing sequence in `[3] × [n] × [n]` is `⌊8n/5⌋` for every natural `n`. In a 2-increasing sequence, each later tuple exceeds each earlier tuple in at least two coordinates. The project also gives width-four formulas and partial width-five bounds. | [Manuscript](https://github.com/Govindest/gowers-long-fixed-width/releases/download/v0.1.0/fixed_width.pdf) · [Lean proofs](https://github.com/Govindest/gowers-long-fixed-width) · [Palomar registration](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000075&version=1) |
-| **Bala supercongruence** | Full-domain formalization of a generalized binomial supercongruence, including signed upper indices. | [Lean proof](https://github.com/Govindest/bala-supercongruence) · [Palomar registration](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000122&version=1) |
-| **Erdős Problem 340** | Strict improvement to a cubic upper coefficient for the Mian–Chowla sequence. The original exponent conjecture remains open. | [Manuscript and proof](https://github.com/Govindest/erdos-340-cubic-bound) |
-| **Greedy additive sequences** | For each fixed integer `h ≥ 3`, the greedy `B_h` sequence starting at zero satisfies `a_h(n) ≤ (C_h − D_h)n^(2h−1) + K_h n^(2h−2)` for some `K_h ≥ 0` and every sufficiently large `n`, where `C_h = 1/((h−2)!(h+1)!)` and `D_h = (h−1)/(4^h 2^(h−1) h! (h−1)!)`. | [Manuscript and proof](https://github.com/Govindest/greedy-bh-coefficient) · [Palomar registration](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000076&version=1) |
-
-These research artifacts are AI-assisted and unrefereed. The repositories document mathematical antecedents, verification scope, reproducibility and provisional novelty assessments.
+The linked repositories distinguish complete kernel-checked statements, supporting formal lemmas, written proofs and computational exhaustion. Palomar registrations record formal verification within their stated scope. The work is AI-assisted and generally unrefereed; priority remains provisional. I select research directions and coordinate investigation and verification. AI agents contribute substantively to discovery, proof development, formalization, computation and review, as documented in each package.
 
 ## MathLab · Experimental AI research
 
-The research infrastructure integrates persistent scheduling, heterogeneous model orchestration, Lean 4 verification, computational search, strategy evolution and controlled inference budgets.
+MathLab integrates persistent scheduling, heterogeneous model orchestration, Lean 4, computational search and controlled inference budgets. The central research question is whether better architectures improve mathematical discovery under comparable computational budgets.
 
-**Preliminary validation** · 30 mathematical problems, Claude Sonnet configurations
-
-| Reasoning strategy | Verified solves |
-| :--- | ---: |
-| One-shot generation | 7 / 30 (23%) |
-| Iterative refinement | 27 / 30 (90%) |
-| Tool-using agent | 29 / 30 (97%) |
-
-These are exploratory results, with unmatched inference budgets and potential benchmark contamination. Ongoing work investigates compute-controlled comparisons, generalization, robustness, and failure modes. The harness is currently a private developer preview; access can be requested for research review.
+An exploratory 30-problem experiment produced 7/30 one-shot solves, 27/30 iterative-refinement solves and 29/30 tool-using-agent solves. Inference budgets were unmatched and contamination was possible. A separate initial compute-matched six-task pilot tied 0/6 versus 0/6. These experiments do not establish architecture superiority.
 
 ## Selected accepted contributions
 
