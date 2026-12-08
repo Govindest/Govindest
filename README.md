@@ -10,6 +10,23 @@ I develop **MathLab**, an experimental research harness for autonomous mathemati
 
 The central question: **Can better research architectures unlock mathematical capabilities beyond those of individual models under comparable computational budgets?**
 
+## Research highlight: Spending limits under uncertain settlement
+
+How much spending authority should a software agent have while earlier payments are still unsettled?
+
+Our AI-assisted research develops a mathematical accounting model for overlapping spending limits and uncertain settlement. Lean verifies that valid atomic accounting steps preserve every modeled fixed limit and that finalized amounts remain fixed, assuming sound settlement evidence and coverage of every still-possible debit. The least safe reserve for each policy row is the maximum possible pending debit, an application of established robust optimization.
+
+In one synthetic comparison with binding budgets and reserves for one modeled settlement-assumption failure:
+
+| Metric | Independent reservations | Correlation-aware reservations |
+| --- | ---: | ---: |
+| Mean initial organization-wide reserves | $508,937.50 | $312,250 |
+| Offers admitted (out of 384) | 106 | 184 |
+
+The mean initial reserve reduction was **38.65%**. Both policies admitted every offer with ample budgets. When every modeled settlement guarantee could fail, the reserve and admission advantages disappeared. Across a wider sensitivity study, correlation-aware reservations admitted fewer offers in 46 of 2,400 episode–setting pairs.
+
+These are model-level guarantees and synthetic results, not production safety guarantees or realized savings. Priority for the exact combination of techniques remains unestablished. The work is unrefereed.
+
 ## MathLab Mathematical Discovery
 
 | Project | Current result | Evidence |
