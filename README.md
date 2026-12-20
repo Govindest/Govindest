@@ -1,12 +1,21 @@
 # Govind Ramanan
 
-**AI research · Mathematics · Formal verification**
+**AI research · Mathematics · Autonomous systems · Formal verification**
 
-Undergraduate at the University of Pennsylvania (Wharton). I direct **MathLab**, an AI-assisted research program investigating mathematical and scientific discovery, formal verification and reliable long-horizon reasoning.
+I'm an undergraduate at the University of Pennsylvania (Wharton), building financial infrastructure for autonomous AI agents. My long-term interest is making financial authority programmable and independently verifiable across autonomous systems and institutions.
+
+I also direct **MathLab**, an AI-assisted research program investigating mathematical and scientific discovery, formal verification and reliable long-horizon reasoning.
 
 [**MathLab research catalogue**](https://mathlab-research.vercel.app/) · [Scientific discovery index](SCIENTIFIC_DISCOVERY.md)
 
-## Research highlight: Spending limits under uncertain settlement
+## Selected AI engineering projects
+
+- [MEGASWARM](https://github.com/Govindest/megaswarm). Open-source orchestration for Claude Code and Codex, with isolated parallel workers, executable acceptance checks and independent review. Published benchmarks include negative results and limitations.
+- [MathLab research catalogue](https://github.com/Govindest/mathlab-research). Public research infrastructure for versioned mathematical results, formal verification records and reproducible evidence.
+
+## Research highlight
+
+### Spending limits under uncertain settlement
 
 How much spending authority should a software agent have while earlier payments are still unsettled?
 
